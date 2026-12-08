@@ -1,11 +1,51 @@
 [
   {
+    "date": "2026-12-08",
+    "cat": "기업동향",
+    "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
+    "source": "제민일보",
+    "desc": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dmJ6Z1J3dWxmRjVHaFlqbkhVQkwxVm43VDVoREVjNmUyLWxKMjRnYThiVkQ3UWN4SnhfTG5SOU9iNlZuc1V4Nk4xZ3B1Q3VsQ0dCY1h3OVprc3pWOEdvNEFxeHh0Zw?oc=5"
+  },
+  {
     "date": "2026-12-07",
     "cat": "정책/규제",
     "title": "EU 규제 앞둔 폴란드, ‘韓 AI 기본법’에 주목한 까닭은?",
     "source": "한스경제",
     "desc": "EU 규제 앞둔 폴란드, ‘韓 AI 기본법’에 주목한 까닭은? 한스경제",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Rm5aT3BKelBzRFBuOHlvZ3B0dWxjaGJvZTAzd1NJb09fMTJtY0xVdjI3cUc1Vy00RjB4TkVBdEdSQ2s4SVhqRXVuSWxyRlFoREM3SVpkdkcxMWcwNlRKM1FUZDZsUTdINk1GddIBb0FVX3lxTE5sV1dzaVpaOWI0N0N2U0QxQmc4cDFJRFktVGMtazNPcVlkbEtKNXlyZy1KZVhWVm1iZEhtWEVhcWtRZ3F0NWZKUG1EMzY5bEdCeGVybnRsWjFRRGNBWk52Vkg1azdTY00wNFN6R2lnQQ?oc=5"
+  },
+  {
+    "date": "2026-12-07",
+    "cat": "기업동향",
+    "title": "HBM 큰손 '엔비디아'서 '빅테크'로…삼전닉스에 새 기회",
+    "source": "머니투데이",
+    "desc": "HBM 큰손 '엔비디아'서 '빅테크'로…삼전닉스에 새 기회 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtS2pQVlJ6WVR4VWtURHFYbGtvc3l2NWdNc2dIeUxaR3l1bTNpalVqMFhYLWpxelBsQ3daMkUzWUVVbjNBRC0zelptMS1wVkh3d1hNaGQ2bERXYTZIcVlNVExaUDFaSVJNczBjSdIBckFVX3lxTE81eG1qQmFVNy1GWnc1dV9pSXZDZ3Bramp2R3g5TDBmR1NFR0VoekRqM3JHVm95VktyZ1huREJlM3FsSVcycWxoSW5McGhMS1FYUnNaZzMwaS1jX1g3d3o1YVZxWTE2VU5UbUFIVDJ1SnJ6QQ?oc=5"
+  },
+  {
+    "date": "2026-12-07",
+    "cat": "기업동향",
+    "title": "ASIC의 2028년 AI 반도체 출하량, 엔비디아 GPU 추월 전망..왜?",
+    "source": "데일리카",
+    "desc": "ASIC의 2028년 AI 반도체 출하량, 엔비디아 GPU 추월 전망..왜? 데일리카",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUU1RQVhta09saVhYQWZpRlBkTExNV2xjc3ZzWjFSRnZUZzRkSTB5ODNhcXI2YjRFc1BmeWtOMTJHSEdicnI3cmZoV3J6aXFiX1Z6Q2ZuYmNDX0d0Wk8wTWJmV1F0MHlvYjB4Z3hTTkVyaTUySGc?oc=5"
+  },
+  {
+    "date": "2026-12-07",
+    "cat": "정책/규제",
+    "title": "한국·폴란드, AI 법제·소버린 AI 협력 논의…정책 교류 확대",
+    "source": "뉴스후플러스",
+    "desc": "한국·폴란드, AI 법제·소버린 AI 협력 논의…정책 교류 확대 뉴스후플러스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVVWtIX094YUlFSzdmckt4aEpqdTF5bWRVT2tVY3RRbmg0UC1DVXlMc254NkdOc3NKcjV1bDl2dXNhOWRiYU1QYlNUQWw5cnl6d01sMkhMUHZ6TmlpU2cyR2JIM1JkMXdxengwOWtn?oc=5"
+  },
+  {
+    "date": "2026-12-07",
+    "cat": "연구/기술",
+    "title": "주권적 에이전트: AI를 더 이상 멈출 수 없게 되는 경로",
+    "source": "GeekNews",
+    "desc": "주권적 에이전트: AI를 더 이상 멈출 수 없게 되는 경로 GeekNews",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vVVhEQ3d5WFhpY3dqMmtfdjJaV2NLTXlfTjdBaWVMWEdrSzNwRklJSVEyQ1Y0d0VfVEJxSmQ1OUNwOGQxNWdDUHdMSQ?oc=5"
   },
   {
     "date": "2026-12-06",
@@ -3958,45 +3998,5 @@
     "source": "IT조선",
     "desc": "UN “AI 발전, 규제 역량 앞질러”… AI 기본법 시행 앞두고 안전성 시험대 IT조선",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SaVJaOWUxejJLVW5JNkIzVTV0MVhZcHJEZThiekRJcm9GQ0dyVEZfb1UwMy1rUklkdHFhaDRCVDhac0RjTzhJc0lMR0VZRC14b3N0bUY1U1NoTUNnel8xQ2hXMXNIQmdNNHJMN0o5bmViMm9E0gF0QVVfeXFMT1JpUlo5ZTF6MktVbkk2QjNVNXQxWFlwckRlOGJ6RElyb0ZDR3JURl9vVTAzLWtSSWR0cWFoNEJUOFpzRGNPOElzSUxHRVlELXhvc3RtRjVTU2hNQ2d6XzFDaFcxc0hCZ000ckw3SjluZWIyb0Q?oc=5"
-  },
-  {
-    "date": "2026-07-02",
-    "cat": "연구/기술",
-    "title": "[현장] AWS \"공공기관도 AI 선택권 있어야\"…정부 \"혁신에 무게\"",
-    "source": "지디넷코리아",
-    "desc": "[현장] AWS \"공공기관도 AI 선택권 있어야\"…정부 \"혁신에 무게\" 지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lZU5TZHlhNTBuTzRNUVJwZTlyS0ZQUUJzU1pMZi1xR2NZMGxySl9RUHBGMm0tZVRUaHhaNnhYRWgwdy0xV1pCZ1paY3R5ZndOWFF2Y19n?oc=5"
-  },
-  {
-    "date": "2026-07-02",
-    "cat": "정책/규제",
-    "title": "“한국 AI 기본법은 EU와 미국의 절충형 모델”...국제 AI 법률저널, 한국 AI법 집중 조명",
-    "source": "인공지능신문",
-    "desc": "“한국 AI 기본법은 EU와 미국의 절충형 모델”...국제 AI 법률저널, 한국 AI법 집중 조명 인공지능신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90YVdNRnRLODB1TnZpQU1yZDAwR2E5LU50R1hTZTBFNjN6QzNqZDZxNlhPSm16cmtOYmV1SlFNM2FOeHdycjJPZDVEV0JMbEdxcXEwMnFjQ1pzZ2ZQYkNwOEFJZFhpWDQ?oc=5"
-  },
-  {
-    "date": "2026-07-01",
-    "cat": "생성AI",
-    "title": "어떤 AI 모델을 사용해야 할까요? ChatGPT, Claude, Gemini, Grok을 위한 2026년 가이드",
-    "source": "Brave New Coin",
-    "desc": "어떤 AI 모델을 사용해야 할까요? ChatGPT, Claude, Gemini, Grok을 위한 2026년 가이드 Brave New Coin",
-    "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOSzdKYlRJbG53cVlfMFJLRzQyb0NMTGYxTUhiX3BWSExMMXhXWFlMVmhTZFpQcE5ZZHhsRHV5RG5nbWZnQlhwTWhqemV1dGJERzdYd2VvVlZkbzlNanNTd2lVcFJEWDlqcDJ0aDlrQTltRk85MEZnbU1IdWhaM3NfaXJ4RXlGRXNEaDlzbHA4Xy1LWFVac21xSWpKcWo0OW0tSnJWcUhnbFp6RXg0cDFLTzFVcHg0Mm8xSUNxdG9rMXVpblBTdDMxekswMXVVUVV6eC10QkhYMTg3eUEyXzdjeVA5VDNPVVUxbW10eW15Rm9LTzZzN3V5MFhNTEtaZzZ2bUxfQmlHdGVUMnRTZGdhOFQ5aGhGVEJ1SjFJdVIxZUFLQjd5YjJZNVBEdkRrMzA5Y281c1F6TmpIbmZyN1JESmJ0SlNObkhQdVd2N28tOHdoT3JRUEdfXzU4aXRUVUw4N2xESmpNWUFhRFZyd2RmYTRZblVwRG5NUDJ6Yy12Nm9BR0M5LXp6cEU5VllmX013dHNNMjVHT2NLOTA5c3E4OVJFaWdSLWpwQXJxVFhpeUJwZU1yVDJZbDFxdVQ0ZzhWSVZERHhHbnJMQVhDWnFOeDhoVWNuRm5JdWpUNg?oc=5"
-  },
-  {
-    "date": "2026-07-01",
-    "cat": "연구/기술",
-    "title": "월드컵 토너먼트 예측, AI 모델별로 실력 차이가 이렇게 크다고?",
-    "source": "odaily.news",
-    "desc": "월드컵 토너먼트 예측, AI 모델별로 실력 차이가 이렇게 크다고? odaily.news",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1cU5td2ZWdUtkb21oOFIzNEFFdHA5Q0d3ZXEwbngwdno5MmsxQjZjV1NHc1FvcGYzTDFUSF90NnZHbjJnTDlyYm12WVg2TTQ?oc=5"
-  },
-  {
-    "date": "2026-07-01",
-    "cat": "기업동향",
-    "title": "엔비디아 새 AI 반도체로 '제2의 전성기' 기회, 삼성전자 SK하이닉스 HBM4 역할 커져",
-    "source": "비즈니스포스트",
-    "desc": "엔비디아 새 AI 반도체로 '제2의 전성기' 기회, 삼성전자 SK하이닉스 HBM4 역할 커져 비즈니스포스트",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sSXBlaG94UU9lWll0VlAxTWFQcXprS2VrTk5NZ3dtYlpTdHlPbGg3YUI0QXlQdkNxRGxqOUVVdm9IRzJ1Q1ZiUkdPSXVBY29jRDVlNVZXQTRhTDRvdlNISjk4TkN3UjhGencxQ0xBWXVwSEE?oc=5"
   }
 ]
