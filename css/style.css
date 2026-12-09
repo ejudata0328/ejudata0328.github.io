@@ -501,8 +501,29 @@ img { max-width: 100%; height: auto; }
 .callout p { margin-bottom: 0; font-size: var(--text-md); color: var(--text-secondary); }
 .callout strong { color: var(--color-primary); }
 
+/* ===== Product Spotlight (제품 소개 + 구매하기) ===== */
+#air7x { scroll-margin-top: 100px; }
+.product-spotlight { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-8); align-items: start; margin-bottom: var(--space-8); }
+.product-gallery { background: var(--bg-gray); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: var(--space-4); }
+.product-gallery img { display: block; width: 100%; height: auto; }
+.product-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); margin-top: var(--space-2); }
+.product-thumbs img { background: var(--bg-white); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+.product-model { font-size: var(--text-2xl, 1.5rem); font-weight: 800; color: var(--color-dark); margin-bottom: var(--space-3); }
+.product-model span { margin-left: var(--space-2); font-size: var(--text-sm); font-weight: 600; color: var(--color-primary); vertical-align: middle; }
+.product-summary .benefit-list { margin-bottom: var(--space-5); }
+.product-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.btn-buy, .btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 44px; padding: var(--space-3) var(--space-5); font-size: var(--text-md); white-space: nowrap; border-radius: var(--radius-sm); transition: background var(--transition-base), color var(--transition-base), transform var(--transition-base); }
+.btn-buy { background: var(--color-primary); color: #fff; font-weight: 700; border: 2px solid var(--color-primary); }
+.btn-buy:hover { background: var(--color-primary-light); border-color: var(--color-primary-light); color: #fff; transform: translateY(-2px); }
+.btn-outline { border: 2px solid var(--color-primary); color: var(--color-primary); font-weight: 600; }
+.btn-outline:hover { background: var(--color-primary); color: #fff; }
+.section-note a { color: var(--color-primary); text-decoration: underline; }
+
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
+    .product-spotlight { grid-template-columns: 1fr; }
+    .product-gallery { max-width: 360px; margin: 0 auto; }
+    .product-actions > a { flex: 1 1 100%; }
     .feature-grid { grid-template-columns: 1fr; }
     .info-table th, .info-table td { display: block; width: 100%; border-top: none; }
     .info-table tr:first-child th { border-top: 1px solid var(--border-color); }
