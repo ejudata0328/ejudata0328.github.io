@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "cat": "기업동향",
+    "title": "빅테크도 'HBM 큰손'… 삼전닉스 미소",
+    "source": "머니투데이",
+    "desc": "빅테크도 'HBM 큰손'… 삼전닉스 미소. AI 분야의 최신 동향입니다.",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaURkNjliV3VMeXFTNzU5MWdsWG44akdHVlFSaE02VjBCbTVCcVBXTmh2Rmc5bkFsbTZUeGg1Y3hmajNhNGlMRnFoME9DWTV0UjFvOEtGWmJRSTNzRmxTVHB2YUpkb0NsQUVIdtIBckFVX3lxTE4tSERudlQ2bjVfekJvOTBsNnZjQ0c4ZzI5dWtrckFyblFMSEVKemsyUkcxdWN6UVFzS1VzUzVLcmdZREJOZDV3dlZBTmJjZGhTRHN6RFlrY0dicDJXb1hRcjdIYjBGRF9QVEQ0STNZeTQ4Zw?oc=5"
+  },
+  {
     "date": "2026-12-08",
     "cat": "기업동향",
     "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
@@ -2888,6 +2896,14 @@
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51RHhJVUlObVFMY2VjSTNTQWwzcXdzT2pFRi1ydDdndW8xTnhNaWJaWTJUbHpOcERpcVFtaEMxQ2dMdjJ0MmZyODFmaFZNanljcmdxMUMya2NYSi1K?oc=5"
   },
   {
+    "date": "2026-08-09",
+    "cat": "기업동향",
+    "title": "팟캐스트 노트 | AI 산업 인사 지진 분석: 구글 DeepMind 수장 교체, 인재 유출 가속화, Transformer 8 명 중 4 명 이미 이탈",
+    "source": "深潮TechFlow",
+    "desc": "팟캐스트 노트 | AI 산업 인사 지진 분석: 구글 DeepMind 수장 교체, 인재 유출 가속화, Transformer 8 명 중 4 명 이미 이탈 深潮TechFlow",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQ19sM0NxaE10UVdCR3B1LVlRR3pJanlnbldXVG5zNEJHdkRyVWhLaU5TemJDcTRRWE5DeXE3U0xpRE1QVGhNaE9XSFJzb0QtVnVDTDVHUk1hQnIx?oc=5"
+  },
+  {
     "date": "2026-08-08",
     "cat": "생성AI",
     "title": "Dropbox는 ChatGPT, Claude, Gemini와의 AI 통합을 확장합니다.",
@@ -3982,21 +3998,5 @@
     "source": "연합뉴스",
     "desc": "[AI돋보기] AI 판 바뀐다…패권전쟁 승부처는 '메모리' 연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Rl9rdzZPekgtczUzTjhtcl8zUVFOSXFycGVrMHRsd1VaMkNzZmQ2MXRJTXI2OEVydUlzOWx3akZwaWF4bG5TUTlIRFdWVDJvX2VJeFhuVG5OOG_SAWBBVV95cUxPRDVXbUJyNVo5NE0xYVVKYUZwZXByVXA1a1JWZjdyQmZuUkFrd0w2QmxPaWFaejRWTUh0QldPRHRlNm1PR0daMHRoeDdJRXVabjVNeWRtcXZVaWU4bWlPZjE?oc=5"
-  },
-  {
-    "date": "2026-07-03",
-    "cat": "기업동향",
-    "title": "카페24, 120여개 AI 모델 통합 관리 서비스 출시 [ 신아일보 강동완 기자 ] : 네이버 블로그",
-    "source": "Naver Blog",
-    "desc": "카페24, 120여개 AI 모델 통합 관리 서비스 출시 [ 신아일보 강동완 기자 ] : 네이버 블로그 Naver Blog",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTm1VX3RkaWhHUjRNa0RGajVjMm80bzY2SkhoeTBaVnF0MGtWdmVSbVVDTFlxSHhMVmR6emVOSnhjRk9oMzAzNzZNZXNNaDRweXpKckV2eDNyVFk5S2FjNXlSa2ZaZWtxUTJ4VDBiNnNLLUcwdjk1Qkg0am5DWmYycGYzQ0pWYUh1eUtTQ0hn?oc=5"
-  },
-  {
-    "date": "2026-07-02",
-    "cat": "정책/규제",
-    "title": "UN “AI 발전, 규제 역량 앞질러”… AI 기본법 시행 앞두고 안전성 시험대",
-    "source": "IT조선",
-    "desc": "UN “AI 발전, 규제 역량 앞질러”… AI 기본법 시행 앞두고 안전성 시험대 IT조선",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SaVJaOWUxejJLVW5JNkIzVTV0MVhZcHJEZThiekRJcm9GQ0dyVEZfb1UwMy1rUklkdHFhaDRCVDhac0RjTzhJc0lMR0VZRC14b3N0bUY1U1NoTUNnel8xQ2hXMXNIQmdNNHJMN0o5bmViMm9E0gF0QVVfeXFMT1JpUlo5ZTF6MktVbkk2QjNVNXQxWFlwckRlOGJ6RElyb0ZDR3JURl9vVTAzLWtSSWR0cWFoNEJUOFpzRGNPOElzSUxHRVlELXhvc3RtRjVTU2hNQ2d6XzFDaFcxc0hCZ000ckw3SjluZWIyb0Q?oc=5"
   }
 ]
